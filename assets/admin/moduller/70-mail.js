@@ -31,6 +31,7 @@ TJKDAdmin.modul({
           testOk = false; A.bildir('Günün Teki yüklendi. Önce "Bana test gönder" ile bak.', 'tamam');
         }).catch(function () { A.bildir('Günün Teki dosyası bulunamadı.', 'hata'); });
       });
+      var ta = A.el('input', 'ad-girdi'); ta.type = 'email'; ta.placeholder = 'Test adresi (boşsa kendi adresin)'; ta.style.maxWidth = '280px'; arac.appendChild(ta);
       var tb = A.el('button', 'ad-dugme ikincil', 'Bana test gönder'); tb.type = 'button';
       var hb = A.el('button', 'ad-dugme', 'Onaylı üyelere gönder' + (s ? ' (' + s.onayli + ')' : '')); hb.type = 'button';
       arac.appendChild(tb); arac.appendChild(hb);
@@ -38,6 +39,7 @@ TJKDAdmin.modul({
       var testOk = false;
       function gonder(test) {
         var g = {konu: konu.value.trim(), icerik: ic.value, test: test};
+        if (test && ta.value.trim()) g.test_adres = ta.value.trim();
         if (teki && ic.value.indexOf('GÜNÜN TEKİ (tasarımlı mail)') === 0) { g.tur = 'gunun_teki'; g.teki = teki; }
         if (g.konu.length < 3 || g.icerik.trim().length < 10) { A.bildir('Konu ve içerik gerekli.', 'hata'); return; }
         if (!test) {
