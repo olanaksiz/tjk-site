@@ -23,6 +23,14 @@ TJKDAdmin.modul({
       var l1 = A.el('label', 'ad-alan'); l1.appendChild(A.el('span', '', 'Konu')); var konu = A.el('input', 'ad-girdi'); konu.maxLength = 150; konu.placeholder = 'Örnek: Davet et, 15 gün Premium kazan'; l1.appendChild(konu); f.appendChild(l1);
       var l2 = A.el('label', 'ad-alan'); l2.appendChild(A.el('span', '', 'İçerik')); var ic = A.el('textarea', 'ad-girdi'); ic.rows = 10; ic.style.minHeight = '200px'; ic.placeholder = 'Merhaba,\n\nBugün ...\n\nhttps://tjkdetay.com/davet/'; l2.appendChild(ic); f.appendChild(l2);
       var arac = A.el('div', 'ad-arac'); k.appendChild(arac);
+      var teki = null;
+      var gb = A.el('button', 'ad-dugme ikincil', 'Günün Tekini yükle'); gb.type = 'button'; arac.appendChild(gb);
+      gb.addEventListener('click', function () {
+        fetch('/mail/gunun-teki.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(function (j) {
+          teki = j; konu.value = j.konu; ic.value = 'GÜNÜN TEKİ (tasarımlı mail)\n\n' + j.no + ' ' + j.ad + ' · ' + j.yer + ' · saat ' + j.saat + '\n%' + j.yuzde + ' — ' + j.toplam + ' yorumcunun ' + j.yorumcu + '\'ı ilk sıraya yazdı.\n\nBu içerik tasarımlı şablonla gider; metni değiştirmek istersen önce yazıyı silip kendin yaz.';
+          testOk = false; A.bildir('Günün Teki yüklendi. Önce "Bana test gönder" ile bak.', 'tamam');
+        }).catch(function () { A.bildir('Günün Teki dosyası bulunamadı.', 'hata'); });
+      });
       var tb = A.el('button', 'ad-dugme ikincil', 'Bana test gönder'); tb.type = 'button';
       var hb = A.el('button', 'ad-dugme', 'Onaylı üyelere gönder' + (s ? ' (' + s.onayli + ')' : '')); hb.type = 'button';
       arac.appendChild(tb); arac.appendChild(hb);
@@ -30,6 +38,7 @@ TJKDAdmin.modul({
       var testOk = false;
       function gonder(test) {
         var g = {konu: konu.value.trim(), icerik: ic.value, test: test};
+        if (teki && ic.value.indexOf('GÜNÜN TEKİ (tasarımlı mail)') === 0) { g.tur = 'gunun_teki'; g.teki = teki; }
         if (g.konu.length < 3 || g.icerik.trim().length < 10) { A.bildir('Konu ve içerik gerekli.', 'hata'); return; }
         if (!test) {
           if (!testOk) { A.bildir('Önce "Bana test gönder" ile kontrol et.', 'hata'); return; }
