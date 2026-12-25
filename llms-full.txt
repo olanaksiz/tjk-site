@@ -25,10 +25,10 @@ Son içerik değişikliği: 2026-12-25
 Ne işe yarar: Günün koşu programı (at, jokey, kilo, start, son 6 koşu), hipodrom programları, muhtemel ganyan/AGF ve galop (idman) bilgileri.
 Güncelleme sıklığı: Her yarış günü; bülten gece yayımlanır, muhtemel/AGF gün içinde yenilenir.
 
-### Adana yarış programı 28 Kasım 2026: koşular ve saatler
+### Adana at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/adana-yaris-programi/
-Açıklama: Adana at yarışı programı: 8 koşu, ilk koşu 14:30. Koşu cinsleri, mesafeler, at sayıları ve tahminler.
-Bölümler: Bugün Adana yarış programı (28 Kasım 2026) · Son yarış günü: 10 Kasım 2026 · Adana yarış günleri ve saatleri · Sık sorulan sorular
+Açıklama: Adana at yarışı programı: son yarış günü, yarış günleri, saatler, pist ve koşu bilgileri.
+Bölümler: Bugün Adana'da yarış var mı? · Son yarış günü: 22 Aralık 2026 · Adana yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -42,7 +42,7 @@ Son içerik değişikliği: 2026-12-06
 ### Antalya at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/antalya-yaris-programi/
 Açıklama: Antalya at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (10 Nisan 2026).
-Bölümler: Bugün Antalya'da yarış var mı? · Son yarış günü: 10 Nisan 2026 · Antalya yarış günleri ve saatleri · Sık sorulan sorular
+Bölümler: Bugün Antalya'da yarış var mı? · Son yarış günü: 24 Aralık 2026 · Antalya yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -188,7 +188,7 @@ Son içerik değişikliği: 2026-12-06
 ### Bursa at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/bursa-yaris-programi/
 Açıklama: Bursa at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (27 Kasım 2026).
-Bölümler: Bugün Bursa'da yarış var mı? · Son yarış günü: 27 Kasım 2026 · Bursa yarış günleri ve saatleri · Sık sorulan sorular
+Bölümler: Bugün Bursa'da yarış var mı? · Bugünün programı: 25 Aralık 2026 · Bursa yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -220,17 +220,17 @@ Bölümler: İstanbul 1. koşu · 17:45 · 1500 m sentetik · İstanbul 2. koşu
 Son içerik değişikliği: 2026-12-09
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### İstanbul at yarışı programı (28 Kasım 2026)
+### İstanbul at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/istanbul-yaris-programi/
-Açıklama: İstanbul at yarışı programı: 9 koşu, ilk koşu 17:15. Koşu cinsleri, mesafeler, at sayıları ve tahminler.
-Bölümler: Bugün İstanbul yarış programı (28 Kasım 2026) · Son yarış günü: 11 Kasım 2026 · İstanbul yarış günleri ve saatleri · Sık sorulan sorular
+Açıklama: İstanbul at yarışı programı: son yarış günü, yarış günleri, saatler, pist ve koşu bilgileri.
+Bölümler: Bugün İstanbul'da yarış var mı? · Son yarış günü: 23 Aralık 2026 · İstanbul yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/izmir-yaris-programi/
 Açıklama: İzmir at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (27 Kasım 2026).
-Bölümler: Bugün İzmir'de yarış var mı? · Son yarış günü: 27 Kasım 2026 · İzmir yarış günleri ve saatleri · Sık sorulan sorular
+Bölümler: Bugün İzmir'de yarış var mı? · Bugünün programı: 25 Aralık 2026 · İzmir yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -265,7 +265,7 @@ Son içerik değişikliği: 2026-12-25
 ### Şanlıurfa at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/sanliurfa-yaris-programi/
 Açıklama: Şanlıurfa at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (9 Kasım 2026).
-Bölümler: Bugün Şanlıurfa'da yarış var mı? · Son yarış günü: 9 Kasım 2026 · Şanlıurfa yarış günleri ve saatleri · Sık sorulan sorular
+Bölümler: Bugün Şanlıurfa'da yarış var mı? · Son yarış günü: 23 Aralık 2026 · Şanlıurfa yarış günleri ve saatleri · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -276,7 +276,7 @@ Güncelleme sıklığı: Her yarış günü, koşudan önce; sonuçla birlikte k
 ### Adana at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/adana-at-yarisi-tahminleri/
 Açıklama: Adana at yarışı tahminleri (Yeşiloba hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
-Bölümler: 28 Kasım 2026 Adana koşuları · Son Adana yarış günü · Adana koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
+Bölümler: Son Adana yarış günü · Adana koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-23
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -317,7 +317,7 @@ Son içerik değişikliği: 2026-12-06
 
 ### Banko tahminler: bugünün at yarışı bankoları | TJK Detay
 URL: https://tjkdetay.com/banko-tahminler/
-Açıklama: Adana, İstanbul banko tahminleri: AGF bankoları, uzmanların ortak bankosu ve AGF favorisinin geçmiş kazanma oranı. 6'lı ganyan banko ayakları.
+Açıklama: Bursa, İzmir banko tahminleri: AGF bankoları, uzmanların ortak bankosu ve AGF favorisinin geçmiş kazanma oranı. 6'lı ganyan banko ayakları.
 Bölümler: Koşu koşu bankolar · AGF favorisi ne sıklıkla kazanıyor? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
@@ -346,7 +346,7 @@ Son içerik değişikliği: 2026-12-25
 ### Bursa at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/bursa-at-yarisi-tahminleri/
 Açıklama: 25 Aralık Cuma Bursa at yarışı tahminleri (Osmangazi hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
-Bölümler: Son Bursa yarış günü · Bursa koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
+Bölümler: Bugünün koşuları: 25 Aralık 2026 · Bursa koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-25
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -443,14 +443,14 @@ Son içerik değişikliği: 2026-12-25
 ### İstanbul at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/istanbul-at-yarisi-tahminleri/
 Açıklama: İstanbul at yarışı tahminleri (Veliefendi hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
-Bölümler: 28 Kasım 2026 İstanbul koşuları · Son İstanbul yarış günü · İstanbul koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
+Bölümler: Son İstanbul yarış günü · İstanbul koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-24
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/izmir-at-yarisi-tahminleri/
 Açıklama: 25 Aralık Cuma İzmir at yarışı tahminleri (Şirinyer hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
-Bölümler: Son İzmir yarış günü · İzmir koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
+Bölümler: Bugünün koşuları: 25 Aralık 2026 · İzmir koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-25
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -1818,7 +1818,7 @@ Güncelleme sıklığı: Koşu bittikçe aynı gün.
 ### Adana at yarışı sonuçları: son yarış günleri ve altılı ödemeleri
 URL: https://tjkdetay.com/adana-at-yarisi-sonuclari/
 Açıklama: Adana at yarışı sonuçları: 10 Kasım 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: Bugün: 28 Kasım 2026 · 10 Kasım 2026 Adana sonuçları · 8 Kasım 2026 Adana sonuçları · 3 Kasım 2026 Adana sonuçları · 1 Kasım 2026 Adana sonuçları · 27 Ekim 2026 Adana sonuçları · Adana'da hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 22 Aralık 2026 Adana sonuçları · 20 Aralık 2026 Adana sonuçları · 19 Aralık 2026 Adana sonuçları · 8 Aralık 2026 Adana sonuçları · 6 Aralık 2026 Adana sonuçları · Adana'da hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -1839,14 +1839,14 @@ Son içerik değişikliği: 2026-12-06
 ### Antalya at yarışı sonuçları ve altılı ödemeleri
 URL: https://tjkdetay.com/antalya-at-yarisi-sonuclari/
 Açıklama: Antalya at yarışı sonuçları: 10 Nisan 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: 10 Nisan 2026 Antalya sonuçları · 9 Nisan 2026 Antalya sonuçları · 7 Nisan 2026 Antalya sonuçları · 2 Nisan 2026 Antalya sonuçları · 31 Mart 2026 Antalya sonuçları · Antalya'da hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 24 Aralık 2026 Antalya sonuçları · 22 Aralık 2026 Antalya sonuçları · 18 Aralık 2026 Antalya sonuçları · 17 Aralık 2026 Antalya sonuçları · 10 Aralık 2026 Antalya sonuçları · Antalya'da hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Bursa at yarışı sonuçları: son yarış günleri ve altılı ödemeleri
 URL: https://tjkdetay.com/bursa-at-yarisi-sonuclari/
 Açıklama: Bursa at yarışı sonuçları: 27 Kasım 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: 27 Kasım 2026 Bursa sonuçları · 9 Kasım 2026 Bursa sonuçları · 6 Kasım 2026 Bursa sonuçları · 2 Kasım 2026 Bursa sonuçları · 30 Ekim 2026 Bursa sonuçları · Bursa'da hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 21 Aralık 2026 Bursa sonuçları · 14 Aralık 2026 Bursa sonuçları · 11 Aralık 2026 Bursa sonuçları · 7 Aralık 2026 Bursa sonuçları · 30 Kasım 2026 Bursa sonuçları · Bursa'da hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -1867,14 +1867,14 @@ Son içerik değişikliği: 2026-12-06
 ### İstanbul at yarışı sonuçları ve altılı ödemeleri
 URL: https://tjkdetay.com/istanbul-at-yarisi-sonuclari/
 Açıklama: İstanbul at yarışı sonuçları: 11 Kasım 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: Bugün: 28 Kasım 2026 · 11 Kasım 2026 İstanbul sonuçları · 8 Kasım 2026 İstanbul sonuçları · 6 Kasım 2026 İstanbul sonuçları · 4 Kasım 2026 İstanbul sonuçları · 1 Kasım 2026 İstanbul sonuçları · İstanbul'da hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 23 Aralık 2026 İstanbul sonuçları · 19 Aralık 2026 İstanbul sonuçları · 16 Aralık 2026 İstanbul sonuçları · 9 Aralık 2026 İstanbul sonuçları · 5 Aralık 2026 İstanbul sonuçları · İstanbul'da hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı sonuçları: son yarış günleri ve altılı ödemeleri
 URL: https://tjkdetay.com/izmir-at-yarisi-sonuclari/
 Açıklama: İzmir at yarışı sonuçları: 27 Kasım 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: 27 Kasım 2026 İzmir sonuçları · 7 Kasım 2026 İzmir sonuçları · 5 Kasım 2026 İzmir sonuçları · 31 Ekim 2026 İzmir sonuçları · 29 Ekim 2026 İzmir sonuçları · İzmir'de hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 24 Aralık 2026 İzmir sonuçları · 20 Aralık 2026 İzmir sonuçları · 18 Aralık 2026 İzmir sonuçları · 17 Aralık 2026 İzmir sonuçları · 11 Aralık 2026 İzmir sonuçları · İzmir'de hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -1894,7 +1894,7 @@ Son içerik değişikliği: 2026-12-25
 ### Şanlıurfa at yarışı sonuçları ve altılı ödemeleri
 URL: https://tjkdetay.com/sanliurfa-at-yarisi-sonuclari/
 Açıklama: Şanlıurfa at yarışı sonuçları: 9 Kasım 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
-Bölümler: 9 Kasım 2026 Şanlıurfa sonuçları · 2 Kasım 2026 Şanlıurfa sonuçları · 26 Ekim 2026 Şanlıurfa sonuçları · 19 Ekim 2026 Şanlıurfa sonuçları · 12 Ekim 2026 Şanlıurfa sonuçları · Şanlıurfa'da hangi günler yarış var? · Sık sorulan sorular
+Bölümler: 23 Aralık 2026 Şanlıurfa sonuçları · 21 Aralık 2026 Şanlıurfa sonuçları · 16 Aralık 2026 Şanlıurfa sonuçları · 14 Aralık 2026 Şanlıurfa sonuçları · 9 Aralık 2026 Şanlıurfa sonuçları · Şanlıurfa'da hangi günler yarış var? · Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -2020,7 +2020,7 @@ Son içerik değişikliği: 2026-12-06
 
 ### AGF tablosu, at yarışı tahminleri ve AGF kuponu | TJK Detay
 URL: https://tjkdetay.com/agf-tablosu/
-Açıklama: Adana ve İstanbul altılı ganyan AGF tablosu: her ayakta atların AGF yüzdesi, eşik seçerek otomatik AGF kuponu, kombinasyon ve tutar hesabı.
+Açıklama: Bursa ve İzmir altılı ganyan AGF tablosu: her ayakta atların AGF yüzdesi, eşik seçerek otomatik AGF kuponu, kombinasyon ve tutar hesabı.
 Bölümler: Sık sorulan sorular
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
