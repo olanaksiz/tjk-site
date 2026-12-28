@@ -18,8 +18,8 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 
 ## Önemli sayfalar
 - [Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay](https://tjkdetay.com/): Yapay zeka at yarışı tahmini: her koşu aynı kural tablosuyla puanlanır; ilk 4, sürpriz adayları, altılı ganyan kuponları ve açık karne.
-- [Bursa TJK yarış programı | tjkdetay](https://tjkdetay.com/program/): Bursa TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
-- [at yarışı tahminleri: Bursa | TJK Detay](https://tjkdetay.com/kosular/): Bursa at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
+- [Bursa ve Şanlıurfa TJK yarış programı | tjkdetay](https://tjkdetay.com/program/): Bursa ve Şanlıurfa TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
+- [at yarışı tahminleri: Bursa ve Şanlıurfa | TJK Detay](https://tjkdetay.com/kosular/): Bursa ve Şanlıurfa at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
 - [At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi](https://tjkdetay.com/sonuclar/): At yarışı sonuçları bugün: ganyan, plase, ikili, sıralı ikili, tabela, altılı, beşli, dörtlü, üçlü ganyan ve yedili plase ne kadar verdi; TJK ikramiyeleri ve dünkü sonuçlar.
 - [Yorumcu Borsası · TJK Detay](https://tjkdetay.com/yorumcu-borsasi/): TJK at yarışı yorumcu borsası: günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
 - [Sürpriz Atlar · TJK Detay](https://tjkdetay.com/surpriz-atlar/): TJK sürpriz atlar: az yazılan atları yorumcuların kaçıncı sıradan verdiği, günün tüm yorumcularının yazdığı atlar, yazan oranı, tur tur değişim, kural şablonu ve altılı kuponlar.
@@ -27,7 +27,7 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 - [Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay](https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/): TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
 - [Altılı ganyan tahminleri (27 Aralık): bugünkü altılı ayakları | TJK Detay](https://tjkdetay.com/altili-ganyan-tahminleri/): Pazar altılı ganyan tahminleri: 2 altılı, ayak ayak koşu bilgisi, at sayısı ve sürpriz riski. İzmir 1. altılı (1.–6. koşular, ilk ayak 14:30); İzmir 2. altılı (3.–8. koşular, ilk ayak
 - [Altılı ganyan sonuçları: altılı ne verdi? (17 Aralık) | TJK Detay](https://tjkdetay.com/altili-ganyan-sonuclari/): altılı ganyan sonuçları ve ikramiyeleri: Antalya 1. altılı 7.871,75 TL; İzmir 1. altılı 603,56 TL; İzmir 2. altılı 8.344,00 TL. Son 30 günün bütün altılı ödemeleri.
-- [Muhtemel ganyan ve AGF (28 Aralık): Bursa | TJK Detay](https://tjkdetay.com/muhtemel-agf/): Pazartesi TJK muhtemel ganyan ve AGF tablosu: Bursa koşularında atların AGF yüzdesi ve muhtemel ganyanı.
+- [Muhtemel ganyan ve AGF (28 Aralık): Bursa ve Şanlıurfa | TJK Detay](https://tjkdetay.com/muhtemel-agf/): Pazartesi TJK muhtemel ganyan ve AGF tablosu: Bursa ve Şanlıurfa koşularında atların AGF yüzdesi ve muhtemel ganyanı.
 - [At yarışı galopları (5 Aralık): bugün koşacak atların idmanları | TJK Detay](https://tjkdetay.com/galoplar/): Cumartesi galopları: bugün koşacak 138 atın son 15 gündeki en yeni idmanı, 1000-800-600-400 m dereceleri ve koşudaki en hızlı işler.
 - [Tahmin kanıtı: koşudan önce mühürlenen ilk 4 tahminleri (SHA-256)](https://tjkdetay.com/tahmin-kaniti/): TJK Detay ilk 4 tahminlerini koşudan önce SHA-256 ile mühürler, koşu bitince açıklar. Tahminin sonradan değiştirilmediğini kendin doğrula.
 - [Başarılı tahminler: tutan altılı kuponlarımız | TJK Detay](https://tjkdetay.com/basarili-tahminler/): Koşudan önce yayımladığımız altılı, 7'li, 5'li ve 3'lü kuponlardan tutanlar, TJK kesin ikramiyeleri ve kazanan atlarıyla tarih tarih liste.
