@@ -14,10 +14,10 @@ Sınırlar: tahminler olasılık değerlendirmesidir, kesin sonuç değildir; bi
 Ne işe yarar: Günün koşularına, kural tablosu tahminlerine ve sonuçlara giriş.
 Güncelleme sıklığı: Her yarış günü birkaç kez (program, tahmin ve sonuç geldikçe).
 
-### Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay
+### Yapay Zeka At Yarışı Tahminleri ve Analizi | TJK Detay
 URL: https://tjkdetay.com/
-Açıklama: Yapay zeka at yarışı tahmini: her koşu aynı kural tablosuyla puanlanır; ilk 4, sürpriz adayları, altılı ganyan kuponları ve açık karne.
-Bölümler: Tahmin değil, tablo. · Hazır kuponlar, her gün yayında · Günün özeti · Çok ayaklı oyunlar ne verdi · Günün en yüksek ganyanları · Gazi jokeyleri · Koşu koşu · At yarışını öğren
+Açıklama: Yapay zeka at yarışı tahminleri: 30 Aralık 2026 İstanbul ve Şanlıurfa koşuları, öne çıkan atlar, en iyi dereceler, sonuçlar ve açık karne. Her at aynı kural tablosuyla puanlanır.
+Bölümler: Bugünün yapay zeka at yarışı tahminleri: 30 Aralık · Tahmin değil, tablo. · Hazır kuponlar, her gün yayında · Günün özeti · Çok ayaklı oyunlar ne verdi · Günün en yüksek ganyanları · Gazi jokeyleri · Koşu koşu
 Son içerik değişikliği: 2026-12-30
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -635,11 +635,11 @@ Bölümler: Yapay zekâ at yarışı platformu nedir? · Platform türleri · Se
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay
+### Ücretsiz yapay zeka at yarışı tahminleri (30 Aralık 2026)
 URL: https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/
-Açıklama: TJK Detay ücretsiz yapay zeka at yarışı tahminleri: her koşu idman, kilo, jokey ve pist kural tablosuyla puanlanır; sanal koşu, banko ve açık karne.
-Bölümler: TJK Detay nedir? · Ücretsiz neler var? · Yapay zeka tahmini nasıl yapıyor? · Şehir şehir yapay zeka at yarışı tahminleri · Bilmen gerekenler · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-06
+Açıklama: İstanbul ve Şanlıurfa için ücretsiz yapay zeka at yarışı tahminleri: koşu koşu öne çıkan at, en iyi derece, dünün karnesi ve yöntemimiz.
+Bölümler: 30 Aralık 2026 yapay zeka at yarışı tahminleri · TJK Detay nedir? · Ücretsiz neler var? · Yapay zeka tahmini nasıl yapıyor? · Şehir şehir yapay zeka at yarışı tahminleri · Bilmen gerekenler · Sık sorulan sorular
+Son içerik değişikliği: 2026-12-30
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Yedili plase tahminleri: bugünkü at yarışı yedili plase tahminleri | TJK Detay

@@ -11,14 +11,14 @@ Every runner is scored with the same rule table (handicap rating, recent form, t
 Race cards, results, payouts, horse/jockey/trainer records and workouts are taken from the public pages of the Jockey Club of Turkey (TJK). TJK Detay is independent and has no official affiliation with TJK; official results are TJK's.
 
 ## Key pages (Turkish)
-- https://tjkdetay.com/ — Yapay Zeka At Yarışı Tahmin ve Analizi | TJK Detay
+- https://tjkdetay.com/ — Yapay Zeka At Yarışı Tahminleri ve Analizi | TJK Detay
 - https://tjkdetay.com/program/ — İstanbul ve Şanlıurfa TJK yarış programı | tjkdetay
 - https://tjkdetay.com/kosular/ — at yarışı tahminleri: İstanbul ve Şanlıurfa | TJK Detay
 - https://tjkdetay.com/sonuclar/ — At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi
 - https://tjkdetay.com/yorumcu-borsasi/ — Yorumcu Borsası · TJK Detay
 - https://tjkdetay.com/surpriz-atlar/ — Sürpriz Atlar · TJK Detay
 - https://tjkdetay.com/favori-atlar/ — Favori Atlar · TJK Detay
-- https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/ — Ücretsiz Yapay Zeka At Yarışı Tahminleri | TJK Detay
+- https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/ — Ücretsiz yapay zeka at yarışı tahminleri (30 Aralık 2026)
 - https://tjkdetay.com/altili-ganyan-tahminleri/ — Altılı ganyan tahminleri (27 Aralık): bugünkü altılı ayakları | TJK Detay
 - https://tjkdetay.com/altili-ganyan-sonuclari/ — Altılı ganyan sonuçları: altılı ne verdi? (17 Aralık) | TJK Detay
 - https://tjkdetay.com/muhtemel-agf/ — Muhtemel ganyan ve AGF (30 Aralık): İstanbul ve Şanlıurfa | TJK Detay
