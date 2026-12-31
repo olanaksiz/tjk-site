@@ -2,7 +2,7 @@
 
 > Türkiye at yarışları için bağımsız, Türkçe analiz sitesi: günlük yarış programı, kural tablosuyla yapay zekâ destekli tahminler (ilk 4 + sürpriz adayları), yorumcu karşılaştırması, muhtemel/AGF, galop, sonuçlar ve ikramiyeler; at, jokey, antrenör ve hipodrom istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-Üretim tarihi: 30.12.2026. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
+Üretim tarihi: 31.12.2026. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
 
 Yöntem: her koşudaki her at aynı kural tablosuyla puanlanır (HP, son koşular, derece, kilo, sınıf, pist/mesafe uyumu, idman, jokey); puan sırasından "ilk 4" ve "sürpriz adayları" çıkar. Yorumcu Borsası, günün yorumcularının hangi atı kaçıncı sıradan yazdığını, geçmiş isabetlerine göre "güçlü yorumcu" karnesini ve canlı muhtemel para hareketini gösterir.
 
