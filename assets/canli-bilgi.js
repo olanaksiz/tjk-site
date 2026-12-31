@@ -38,7 +38,7 @@ function canliBilgi(){
   }
   var iz='';
   function al(){
-    if(document.hidden)return;
+    if(document.hidden&&iz)return;
     fetch(A.url+'/rest/v1/canli_bilgiler?select=id,zaman,kosu,saat,tur,baslik,metin&zaman=gte.'+encodeURIComponent(gun()+'T00:00:00+03:00')+'&order=zaman.desc,id.desc&limit=80',{headers:{apikey:A.anon}})
       .then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){var y=JSON.stringify(j);if(y!==iz){iz=y;veri=j;ciz()}else guncel()}).catch(function(){});
   }
