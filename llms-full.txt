@@ -2,7 +2,7 @@
 
 > Türkiye at yarışları için bağımsız, Türkçe analiz sitesi: günlük yarış programı, kural tablosuyla yapay zekâ destekli tahminler (ilk 4 + sürpriz adayları), yorumcu karşılaştırması, muhtemel/AGF, galop, sonuçlar ve ikramiyeler; at, jokey, antrenör ve hipodrom istatistikleri. Bilgi amaçlıdır, bahis tavsiyesi değildir.
 
-Üretim tarihi: 31.12.2026. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
+Üretim tarihi: 01.01.2027. Bu dosya her yayında sitedeki gerçek sayfalardan otomatik üretilir; noindex, üyelik ve Premium içerik içermez.
 
 Yöntem: her koşudaki her at aynı kural tablosuyla puanlanır (HP, son koşular, derece, kilo, sınıf, pist/mesafe uyumu, idman, jokey); puan sırasından "ilk 4" ve "sürpriz adayları" çıkar. Yorumcu Borsası, günün yorumcularının hangi atı kaçıncı sıradan yazdığını, geçmiş isabetlerine göre "güçlü yorumcu" karnesini ve canlı muhtemel para hareketini gösterir.
 
@@ -751,7 +751,7 @@ Son içerik değişikliği: 2026-12-31
 URL: https://tjkdetay.com/yorumcular/analiz-ganyan/
 Açıklama: analiz ganyan at yarışı tahminleri (YouTube): 81 koşuda kazanan ilk 3 tercihte %37, 1. tercih %20. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: analiz ganyan isabet karnesi · 1 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2026-12-30
+Son içerik değişikliği: 2026-12-31
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Arda Acar at yarışı tahminleri: isabet karnesi | TJK Detay
