@@ -2594,3 +2594,5 @@ html.ak-acik{overflow:hidden}
 .al-kart .al-git{display:flex;align-items:center;justify-content:center;width:100%;height:48px;box-sizing:border-box;padding:0 18px;border-radius:12px;background:#D21F1F;color:#fff;font:800 16px/1 var(--govde);text-decoration:none;letter-spacing:.2px;box-shadow:0 4px 12px rgba(210,31,31,.3)}.al-kart .al-git:hover{background:#B00000}
 
 .ilg-ozet{margin:18px 0 4px;padding:10px 14px;border-radius:10px;background:#EAF2FF;color:#143A7A;font-size:15px}.ilg-tur.ilg-ortak{background:#2E6BDB;color:#fff}@media (prefers-color-scheme:dark){.ilg-ozet{background:#10264F;color:#CFE0FF}}
+
+/*tasma 01.01.27*/@media(max-width:350px){header.ust .kap{gap:6px!important;padding:0 10px!important}header.ust .mmenu{margin-left:0!important}header.ust .mmenu summary{padding:9px 7px!important;gap:5px;font-size:14px!important}}@media(min-width:761px) and (max-width:800px){header.ust .kap{gap:16px!important}}@media(max-width:760px){.ic-tablo{display:block;overflow-x:auto;max-width:100%}}
