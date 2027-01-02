@@ -540,8 +540,8 @@ Son içerik değişikliği: 2027-01-01
 ### Yabancı at yarışı tahminleri: bugünün yurt dışı koşuları | TJK Detay
 URL: https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
 Açıklama: Bugünün yabancı at yarışı koşuları: ABD, İngiltere, Güney Afrika ve Avustralya hipodromları, Türkiye saati, yorumcuların öne çıkardığı atlar ve sonuçlar.
-Bölümler: 2 Ocak 2027 yabancı koşuları · Toowoomba · Turffontein · Lingfield · Greyville · Belmont Park · Gulfstream Park · Oaklawn Park
-Son içerik değişikliği: 2026-12-06
+Bölümler: 2 Ocak 2027 yabancı koşuları · Toowoomba Avustralya · 8 koşu · Turffontein Güney Afrika · 8 koşu · Lingfield İngiltere · 8 koşu · Greyville Güney Afrika · 8 koşu · Belmont Park ABD · 8 koşu · Gulfstream Park ABD · 8 koşu · Oaklawn Park ABD · 8 koşu
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### ABD (Amerika) at yarışı tahminleri: Gulfstream Park, Belmont Park, Aqueduct, Saratoga, Santa Anita | TJK Detay
