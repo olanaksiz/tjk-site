@@ -50,7 +50,7 @@ Son içerik değişikliği: 2027-01-02
 URL: https://tjkdetay.com/bulten/
 Açıklama: Günlük at yarışı bülteni: her sabah koşulardan önce AGF, pist, hava ve yorumcu özeti; her akşam kazananlar, sürprizler, ikramiyeler ve karne.
 Son içerik değişikliği: 2026-12-06
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/sonuclar/
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
 
 ### 13 Kasım Cuma at yarışı sonuçları: Bursa ve İstanbul kazananları
 URL: https://tjkdetay.com/bulten/2026-11-13-aksam/
@@ -197,7 +197,7 @@ URL: https://tjkdetay.com/canli/
 Açıklama: TJK TV'nin resmi YouTube yayınları tek sayfada: eyerleme alanı, start kura çekimi ve yurt dışı at yarışları canlı yayını.
 Bölümler: Yurt içi yayınlar · Yurt dışı yayınlar
 Son içerik değişikliği: 2026-12-06
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/sonuclar/
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
 
 ### Diyarbakır at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/diyarbakir-yaris-programi/
@@ -260,7 +260,7 @@ URL: https://tjkdetay.com/program/
 Açıklama: Adana ve İstanbul TJK at yarışı programı: koşan atlar, jokey, kilo, start, son 6 koşu, AGF ve ganyan.
 Bölümler: Adana Adana Yeşiloba Hipodromu · İstanbul Veliefendi Hipodromu
 Son içerik değişikliği: 2027-01-01
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/bulten/, https://tjkdetay.com/sonuclar/
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/bulten/, https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
 
 ### Şanlıurfa at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/sanliurfa-yaris-programi/
@@ -537,10 +537,10 @@ Bölümler: Üçlü ganyan nedir, nasıl oynanır? · Üçlü ganyan tahminleri 
 Son içerik değişikliği: 2027-01-01
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
-### Yabancı at yarışı tahminleri: yurt dışı koşular rehberi | TJK Detay
+### Yabancı at yarışı tahminleri: bugünün yurt dışı koşuları | TJK Detay
 URL: https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
-Açıklama: Yabancı at yarışı tahminleri için rehber: ABD, Fransa, İngiltere ve Güney Afrika koşularında sabit oran, AGF ve para akışı nasıl okunur, hangi bahis daha istikrarlı?
-Bölümler: Yabancı koşular nedir? · Yabancı at yarışı tahmini yaparken nelere bakılır? · Yabancı koşularda hangi bahis daha mantıklı? · Yabancı koşu programı ve sonuçları · Ülkelere göre yurt dışı at yarışı tahminleri · Sık sorulan sorular
+Açıklama: Bugünün yabancı at yarışı koşuları: ABD, İngiltere, Güney Afrika ve Avustralya hipodromları, Türkiye saati, yorumcuların öne çıkardığı atlar ve sonuçlar.
+Bölümler: 2 Ocak 2027 yabancı koşuları · Toowoomba · Turffontein · Lingfield · Greyville · Belmont Park · Gulfstream Park · Oaklawn Park
 Son içerik değişikliği: 2026-12-06
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
@@ -2232,7 +2232,7 @@ URL: https://tjkdetay.com/bahis-girdi-cikti/
 Açıklama: Yerli ve yurt dışı TJK koşularında ganyan ve ikili muhtemellerinde paranın hangi ata girip çıktığını 5 saniyede yenilenen canlı grafiklerle izleyin.
 Bölümler: Havuz payı sıralaması · 📌 Sabit ihtimalli oranlar · CANLI Yarıştayız yayını · Para akışı · Para akışı · kime girdi, kime çıktı · tjkdetay analizi · bu koşu · Ganyan seyri · İkili havuzu
 Son içerik değişikliği: 2026-12-29
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/sonuclar/
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
 
 ### Bütçeye göre altılı kupon: bütçeni gir, AGF'ye göre kupon kur
 URL: https://tjkdetay.com/butce-kuponu/
@@ -3099,4 +3099,4 @@ URL: https://tjkdetay.com/premium/
 Açıklama: tjkdetay.com premium üyelik: her altılı için yapay zekâ ile hazırlanan küçük, orta ve büyük kuponlar.
 Bölümler: 15 günlük · 3 aylık · Ödeme: Havale / EFT · Havale / EFT ile öde · Talebin alındı
 Son içerik değişikliği: 2026-12-06
-İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/sonuclar/
+İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/, https://tjkdetay.com/yabanci-at-yarisi-tahminleri/
