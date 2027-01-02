@@ -18,7 +18,7 @@ Güncelleme sıklığı: Her yarış günü birkaç kez (program, tahmin ve sonu
 URL: https://tjkdetay.com/
 Açıklama: Yapay zeka at yarışı tahminleri: 2 Ocak 2027 Adana ve İstanbul koşuları, öne çıkan atlar, en iyi dereceler, sonuçlar ve açık karne. Her at aynı kural tablosuyla puanlanır.
 Bölümler: Canlı bilgiler · Bugünün yapay zeka at yarışı tahminleri: 2 Ocak · Tahmin değil, tablo. · Hazır kuponlar, her gün yayında · Günün özeti · Çok ayaklı oyunlar ne verdi · Günün en yüksek ganyanları · Gazi jokeyleri
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ## Yarış programı, muhtemel, AGF ve galoplar (35 sayfa)
@@ -29,21 +29,21 @@ Güncelleme sıklığı: Her yarış günü; bülten gece yayımlanır, muhtemel
 URL: https://tjkdetay.com/adana-yaris-programi/
 Açıklama: Adana at yarışı programı: son yarış günü, yarış günleri, saatler, pist ve koşu bilgileri.
 Bölümler: Bugün Adana'da yarış var mı? · Bugünün programı: 2 Ocak 2027 · Adana yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ankara at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/ankara-yaris-programi/
 Açıklama: Ankara at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (7 Kasım 2026).
 Bölümler: Bugün Ankara'da yarış var mı? · Son yarış günü: 7 Kasım 2026 · Ankara yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Antalya at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/antalya-yaris-programi/
 Açıklama: Antalya at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (1 Ocak 2027).
 Bölümler: Bugün Antalya'da yarış var mı? · Son yarış günü: 1 Ocak 2027 · Antalya yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### At yarışı bülteni: her gün sabah ve akşam | TJK Detay
@@ -189,7 +189,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/bursa-yaris-programi/
 Açıklama: Bursa at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (28 Aralık 2026).
 Bölümler: Bugün Bursa'da yarış var mı? · Son yarış günü: 28 Aralık 2026 · Bursa yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### TJK TV ve Tay TV canlı izle, yarış tekrarları: yurt içi ve TJK TV 2 yurt dışı at yarışları
@@ -203,14 +203,14 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/diyarbakir-yaris-programi/
 Açıklama: Diyarbakır at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (7 Kasım 2026).
 Bölümler: Bugün Diyarbakır'da yarış var mı? · Son yarış günü: 7 Kasım 2026 · Diyarbakır yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Elazığ at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/elazig-yaris-programi/
 Açıklama: Elazığ at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (11 Kasım 2026).
 Bölümler: Bugün Elazığ'da yarış var mı? · Son yarış günü: 11 Kasım 2026 · Elazığ yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### At yarışı galopları (5 Aralık): bugün koşacak atların idmanları | TJK Detay
@@ -224,28 +224,28 @@ Son içerik değişikliği: 2026-12-09
 URL: https://tjkdetay.com/istanbul-yaris-programi/
 Açıklama: İstanbul at yarışı programı: son yarış günü, yarış günleri, saatler, pist ve koşu bilgileri.
 Bölümler: Bugün İstanbul'da yarış var mı? · Bugünün programı: 2 Ocak 2027 · İstanbul yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/izmir-yaris-programi/
 Açıklama: İzmir at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (1 Ocak 2027).
 Bölümler: Bugün İzmir'de yarış var mı? · Son yarış günü: 1 Ocak 2027 · İzmir yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kocaeli at yarışı programı: yarış günleri ve saatleri
 URL: https://tjkdetay.com/kocaeli-yaris-programi/
 Açıklama: Kocaeli at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (10 Kasım 2026).
 Bölümler: Bugün Kocaeli'nde yarış var mı? · Son yarış günü: 10 Kasım 2026 · Kocaeli yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### at yarışı tahminleri: Adana ve İstanbul | TJK Detay
 URL: https://tjkdetay.com/kosular/
 Açıklama: Adana ve İstanbul at yarışı tahminleri: her koşu için sıralı ilk 4, sürpriz adayları ve sonuçlar.
 Bölümler: Adana Adana Yeşiloba Hipodromu · 8 koşu · İstanbul Veliefendi Hipodromu · 7 koşu
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Muhtemel ganyan ve AGF (2 Ocak): Adana ve İstanbul | TJK Detay
@@ -266,7 +266,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/sanliurfa-yaris-programi/
 Açıklama: Şanlıurfa at yarışı programı: yarış günleri, tipik başlama saatleri, pistler ve son yarış günü (30 Aralık 2026).
 Bölümler: Bugün Şanlıurfa'da yarış var mı? · Son yarış günü: 30 Aralık 2026 · Şanlıurfa yarış günleri ve saatleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ## Analiz ve tahminler (246 sayfa)
@@ -277,7 +277,7 @@ Güncelleme sıklığı: Her yarış günü, koşudan önce; sonuçla birlikte k
 URL: https://tjkdetay.com/adana-at-yarisi-tahminleri/
 Açıklama: 2 Ocak Cumartesi Adana at yarışı tahminleri (Yeşiloba hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Bugünün koşuları: 2 Ocak 2027 · Adana koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Altılı ganyan tahminleri (27 Aralık): bugünkü altılı ayakları | TJK Detay
@@ -291,14 +291,14 @@ Son içerik değişikliği: 2026-12-30
 URL: https://tjkdetay.com/ankara-at-yarisi-tahminleri/
 Açıklama: Ankara at yarışı tahminleri (75. Yıl hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Ankara yarış günü · Ankara koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Antalya at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/antalya-at-yarisi-tahminleri/
 Açıklama: Antalya at yarışı tahminleri (Antalya hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Antalya yarış günü · Antalya koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### At yarışı tahmin programı ve tahmin makinesi | TJK Detay
@@ -319,7 +319,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/banko-tahminler/
 Açıklama: Bursa, İzmir banko tahminleri: AGF bankoları, uzmanların ortak bankosu ve AGF favorisinin geçmiş kazanma oranı. 6'lı ganyan banko ayakları.
 Bölümler: Koşu koşu bankolar · AGF favorisi ne sıklıkla kazanıyor? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Başarılı tahminler: tutan altılı kuponlarımız | TJK Detay
@@ -347,7 +347,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/bursa-at-yarisi-tahminleri/
 Açıklama: Bursa at yarışı tahminleri (Osmangazi hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Bursa yarış günü · Bursa koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Gazi Koşusu ve büyük koşular: G1, G2, G3 kazananları | TJK Detay
@@ -368,7 +368,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/diyarbakir-at-yarisi-tahminleri/
 Açıklama: Diyarbakır at yarışı tahminleri (Diyarbakır hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Diyarbakır yarış günü · Diyarbakır koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Dörtlü ganyan tahminleri: bugünkü at yarışı dörtlü ganyan tahminleri | TJK Detay
@@ -382,7 +382,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/elazig-at-yarisi-tahminleri/
 Açıklama: Elazığ at yarışı tahminleri (Elazığ hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Elazığ yarış günü · Elazığ koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Favori analizi: AGF favorisi ne sıklıkla kazanıyor
@@ -416,7 +416,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/gunun-bankosu/
 Açıklama: Günün bankosu ve günün teki, günün sürprizi ve bombası: 2 Ocak 2027 Cumartesi at yarışlarında kural tablosu ve yorumcu oylarına göre banko atlar, bomba atlar, cazip atlar.
 Bölümler: Günün bankosu ve günün teki (2 Ocak 2027 Cumartesi) · Günün sürprizi, günün bombası ve cazip atlar · Bu liste nasıl çıkıyor? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Hazır kuponlar: bugünün altılı ganyan kuponları | TJK Detay
@@ -437,35 +437,35 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/ilgi-cekici-notlar/
 Açıklama: at yarışı ilgi çekici notları: dil bağı, gözlük, padok, tempo ve jokey değişiklikleri; koşu bitince sonuçlarıyla.
 Bölümler: Adana · İstanbul
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İstanbul at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/istanbul-at-yarisi-tahminleri/
 Açıklama: 2 Ocak Cumartesi İstanbul at yarışı tahminleri (Veliefendi hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Bugünün koşuları: 2 Ocak 2027 · İstanbul koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/izmir-at-yarisi-tahminleri/
 Açıklama: İzmir at yarışı tahminleri (Şirinyer hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son İzmir yarış günü · İzmir koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kocaeli at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/kocaeli-at-yarisi-tahminleri/
 Açıklama: Kocaeli at yarışı tahminleri (Kartepe hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Kocaeli yarış günü · Kocaeli koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Günün öne çıkan atları: en çok yazılan ve favori atlar
 URL: https://tjkdetay.com/one-cikan-atlar/
 Açıklama: bülteninde öne çıkan atlar: yorumcuların en çok yazdığı ve 1. sıraya koyduğu atlar, en iyi jokey, en iyi orijin ve taze galop; koşu koşulları…
 Bölümler: Koşacak koşular: koşuya dokun, en iyi atları gör · Günün en çok öne çıkan 12 atı · Koşu koşu öne çıkanlar · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Plase tahminleri: bugünkü at yarışı plase tahminleri | TJK Detay
@@ -479,14 +479,14 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/sanal-kosu/
 Açıklama: koşularını verilere göre sanal olarak koşturun: animasyonlu sanal yarış, 1.000 sanal koşuda kazanma ve ilk 3 yüzdeleri, gerçek sonuçla…
 Bölümler: 1.000 sanal koşu
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Şanlıurfa at yarışı tahminleri, altılı tahminleri ve yorumları | TJK Detay
 URL: https://tjkdetay.com/sanliurfa-at-yarisi-tahminleri/
 Açıklama: Şanlıurfa at yarışı tahminleri (Şanlıurfa hipodromu): koşu koşu ilk 4, 1. ve 2. altılı tahminleri, banko ve sürpriz atlar, yorumcu yorumları. Yapay zekâ destekli, ücretsiz.
 Bölümler: Son Şanlıurfa yarış günü · Şanlıurfa koşularını nasıl analiz ediyoruz? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Sıralı ikili tahminleri: bugünkü at yarışı sıralı ikili tahminleri | TJK Detay
@@ -527,7 +527,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/tek-altili/
 Açıklama: TJK tek altılı kolonları: her ayağın AGF 1.'si (1,25 TL), AGF ilk 2 ve ilk 3 kuponları ve 2026 arşivinde ne kazandırdıkları.
 Bölümler: Bugünkü tek altılı kolonları · Arşiv karnesi: AGF kuponları ne kazandırdı? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Üçlü ganyan tahminleri: bugünkü at yarışı üçlü ganyan tahminleri | TJK Detay
@@ -639,7 +639,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/yapay-zeka-at-yarisi-tahminleri/
 Açıklama: Adana ve İstanbul için ücretsiz yapay zeka at yarışı tahminleri: koşu koşu öne çıkan at, en iyi derece, dünün karnesi ve yöntemimiz.
 Bölümler: 2 Ocak 2027 yapay zeka at yarışı tahminleri · TJK Detay nedir? · Ücretsiz neler var? · Yapay zeka tahmini nasıl yapıyor? · Şehir şehir yapay zeka at yarışı tahminleri · Bilmen gerekenler · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Yedili plase tahminleri: bugünkü at yarışı yedili plase tahminleri | TJK Detay
@@ -660,14 +660,14 @@ Son içerik değişikliği: 2026-12-05
 URL: https://tjkdetay.com/yorumcu-ilk-4/
 Açıklama: Yorumcu ilk 4: her koşuda 100'e yakın at yarışı yorumcusunun en çok yazdığı 4 at, yazılma yüzdeleri ve ilk tercih sayıları; günlük ve koşu koşu.
 Bölümler: Adana 8 koşu · ilk koşu 14:30 · İstanbul 7 koşu · ilk koşu 18:30 · Bugünkü karne
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Yorumcu kuponları: günün standart altılısı ve yorumcu tahminleri
 URL: https://tjkdetay.com/yorumcu-kuponlari/
 Açıklama: için yorumcuların altılı ganyan tahminleri: standart kupon ve yorumcu kuponları, canlı durum. Premium üyelere.
 Bölümler: Yorumcu kuponları nedir?
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### At yarışı yorumcuları ve tahmin karneleri | TJK Detay
@@ -765,7 +765,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/at-analiz/
 Açıklama: AT ANALİZ at yarışı tahminleri (YT): 87 koşuda kazanan ilk 3 tercihte %45, 1. tercih %27. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: AT ANALİZ isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Atahan Zilcioğlu at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -835,7 +835,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/bayganyan/
 Açıklama: BayGanyan at yarışı tahminleri (?/bayganyan): 136 koşuda kazanan ilk 3 tercihte %50, 1. tercih %29. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: BayGanyan isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Bayinin Kedisi at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -905,7 +905,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/c-a/
 Açıklama: C.A at yarışı tahminleri (ganyantime2): 16 koşuda kazanan ilk 3 tercihte %37, 1. tercih %18. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: C.A isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Çağlar Kaya at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -940,7 +940,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/cengiz-aydeniz/
 Açıklama: Cengiz Aydeniz at yarışı tahminleri (lf/liderform): 344 koşuda kazanan ilk 3 tercihte %47, 1. tercih %21. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: Cengiz Aydeniz isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Çetin Gökduman at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1059,7 +1059,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/emre-temeltas/
 Açıklama: Emre Temeltaş at yarışı tahminleri (lf/liderform): 401 koşuda kazanan ilk 3 tercihte %48, 1. tercih %23. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: Emre Temeltaş isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### En Şanslı İsimler at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1094,7 +1094,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/ercan-ozkan/
 Açıklama: Ercan Özkan at yarışı tahminleri (lf/liderform): 310 koşuda kazanan ilk 3 tercihte %48, 1. tercih %20. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: Ercan Özkan isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Erdinç Aktaş at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1381,7 +1381,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/i-u/
 Açıklama: İ.U at yarışı tahminleri (ganyantime2): 16 koşuda kazanan ilk 3 tercihte %50, 1. tercih %25. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: İ.U isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İlkem Tunçer at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1402,7 +1402,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/irfan-umut/
 Açıklama: İrfan Umut at yarışı tahminleri (lf/liderform): 365 koşuda kazanan ilk 3 tercihte %48, 1. tercih %20. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: İrfan Umut isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İsa Evren at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1521,7 +1521,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/k-a/
 Açıklama: K.A at yarışı tahminleri (ganyantime/ganyantime2): 32 koşuda kazanan ilk 3 tercihte %43, 1. tercih %9. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: K.A isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kamil Ertan at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -1843,7 +1843,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/yorumcular/t-yaris-bulteni/
 Açıklama: T. Yarış Bülteni at yarışı tahminleri (bülten/ganyantime/ganyantime2/gazete): 100 koşuda kazanan ilk 3 tercihte %42, 1. tercih %22. Günün seçimleri ve bağımsız isabet karnesi.
 Bölümler: T. Yarış Bülteni isabet karnesi · 2 Ocak 2027 seçimleri · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### tjk-tahmin at yarışı tahminleri: isabet karnesi | TJK Detay
@@ -2001,7 +2001,7 @@ Güncelleme sıklığı: Koşu bittikçe aynı gün.
 URL: https://tjkdetay.com/adana-at-yarisi-sonuclari/
 Açıklama: Adana at yarışı sonuçları: 29 Aralık 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 29 Aralık 2026 Adana sonuçları · 27 Aralık 2026 Adana sonuçları · 26 Aralık 2026 Adana sonuçları · 22 Aralık 2026 Adana sonuçları · 20 Aralık 2026 Adana sonuçları · Adana'da hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Altılı ganyan sonuçları: altılı ne verdi? (17 Aralık) | TJK Detay
@@ -2022,14 +2022,14 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/antalya-at-yarisi-sonuclari/
 Açıklama: Antalya at yarışı sonuçları: 1 Ocak 2027 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 1 Ocak 2027 Antalya sonuçları · 31 Aralık 2026 Antalya sonuçları · 29 Aralık 2026 Antalya sonuçları · 24 Aralık 2026 Antalya sonuçları · 22 Aralık 2026 Antalya sonuçları · Antalya'da hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Bursa at yarışı sonuçları: son yarış günleri ve altılı ödemeleri
 URL: https://tjkdetay.com/bursa-at-yarisi-sonuclari/
 Açıklama: Bursa at yarışı sonuçları: 28 Aralık 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 28 Aralık 2026 Bursa sonuçları · 25 Aralık 2026 Bursa sonuçları · 21 Aralık 2026 Bursa sonuçları · 14 Aralık 2026 Bursa sonuçları · 11 Aralık 2026 Bursa sonuçları · Bursa'da hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Diyarbakır at yarışı sonuçları ve altılı ödemeleri
@@ -2050,14 +2050,14 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/istanbul-at-yarisi-sonuclari/
 Açıklama: İstanbul at yarışı sonuçları: 30 Aralık 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 30 Aralık 2026 İstanbul sonuçları · 26 Aralık 2026 İstanbul sonuçları · 23 Aralık 2026 İstanbul sonuçları · 19 Aralık 2026 İstanbul sonuçları · 16 Aralık 2026 İstanbul sonuçları · İstanbul'da hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir at yarışı sonuçları: son yarış günleri ve altılı ödemeleri
 URL: https://tjkdetay.com/izmir-at-yarisi-sonuclari/
 Açıklama: İzmir at yarışı sonuçları: 1 Ocak 2027 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 1 Ocak 2027 İzmir sonuçları · 31 Aralık 2026 İzmir sonuçları · 27 Aralık 2026 İzmir sonuçları · 25 Aralık 2026 İzmir sonuçları · 24 Aralık 2026 İzmir sonuçları · İzmir'de hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kocaeli at yarışı sonuçları ve altılı ödemeleri
@@ -2077,7 +2077,7 @@ Son içerik değişikliği: 2027-01-01
 URL: https://tjkdetay.com/sanliurfa-at-yarisi-sonuclari/
 Açıklama: Şanlıurfa at yarışı sonuçları: 30 Aralık 2026 kazananları, ganyanlar ve altılı ganyan ikramiyesi; son 5 yarış günü ve yarış günleri.
 Bölümler: 30 Aralık 2026 Şanlıurfa sonuçları · 28 Aralık 2026 Şanlıurfa sonuçları · 23 Aralık 2026 Şanlıurfa sonuçları · 21 Aralık 2026 Şanlıurfa sonuçları · 16 Aralık 2026 Şanlıurfa sonuçları · Şanlıurfa'da hangi günler yarış var? · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### At yarışı sonuçları bugün: TJK sonuç, altılı ganyan ne verdi
@@ -2109,7 +2109,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/hipodromlar/adana-yesiloba/
 Açıklama: Adana Yeşiloba Hipodromu (Adana): pist türleri ve uzunlukları, günün koşuları ve ilk 4 analizi, sezonun en çok kazanan jokeyleri.
 Bölümler: 28 Kasım 2026 koşuları · Adana Yeşiloba Hipodromu hakkında · 2026 sezonunda en çok kazanan jokeyler · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Ankara 75. Yıl Hipodromu: pistler, koşular ve jokeyler
@@ -2151,7 +2151,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/hipodromlar/istanbul-veliefendi/
 Açıklama: İstanbul Veliefendi Hipodromu (İstanbul): pist türleri ve uzunlukları, günün koşuları ve ilk 4 analizi, sezonun en çok kazanan jokeyleri.
 Bölümler: 28 Kasım 2026 koşuları · İstanbul Veliefendi Hipodromu hakkında · 2026 sezonunda en çok kazanan jokeyler · Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### İzmir Şirinyer Hipodromu: pistler, koşular ve jokeyler
@@ -2204,7 +2204,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/agf-tablosu/
 Açıklama: Bursa ve İzmir altılı ganyan AGF tablosu: her ayakta atların AGF yüzdesi, eşik seçerek otomatik AGF kuponu, kombinasyon ve tutar hesabı.
 Bölümler: Sık sorulan sorular
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Altılı ganyan hesaplama: kupon tutarı ve kombinasyon hesaplayıcı
@@ -2217,7 +2217,7 @@ Son içerik değişikliği: 2026-12-06
 ### Altılım ne verir? AGF ile altılı ganyan ödeme tahmini
 URL: https://tjkdetay.com/altilim-ne-verir/
 Açıklama: Altılı kuponunu işaretle: kombinasyon, kupon bedeli, ayak ayak durum ve AGF'ye göre tahmini ödeme.
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Aygır istatistikleri | TJK Detay
@@ -2350,7 +2350,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/hiz-figurleri/
 Açıklama: at yarışlarında her atın hız figürü (100 m başına saniye), en hızlı ata göre farkı ve tahmini derecesi; hipodrom, pist ve mesafe parına göre.
 Bölümler: Adana 1. koşu 14:30 · 2000 m kum · Handikap 16/Dişi /H1 · Adana 2. koşu 15:00 · 1300 m kum · Maiden/Dişi · Adana 3. koşu 15:30 · 2000 m sentetik · ŞARTLI 3/DHÖW · Adana 4. koşu 16:00 · 1400 m sentetik · SATIŞ 2 · Adana 5. koşu 16:30 · 1300 m kum · Maiden/Dişi · Adana 6. koşu 17:00 · 1200 m kum · Handikap 16/DHÖW /H1 · Adana 7. koşu 17:30 · 1500 m sentetik · ŞARTLI 5 · Adana 8. koşu 18:00 · 1900 m kum · Handikap 15 /H1
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Jokey–antrenör ikilileri: en çok birlikte kazananlar (TJK 2026)
@@ -2364,14 +2364,14 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/jokey-at-uyumu/
 Açıklama: at yarışlarında her atın bugünkü jokeyiyle geçmiş koşuları: biniş sayısı, galibiyet ve ilk 3; jokeyi değişen ve ilk kez binilen atlar.
 Bölümler: Adana 1. koşu 14:30 · 2000 m kum · Adana 2. koşu 15:00 · 1300 m kum · Adana 3. koşu 15:30 · 2000 m sentetik · Adana 4. koşu 16:00 · 1400 m sentetik · Adana 5. koşu 16:30 · 1300 m kum · Adana 6. koşu 17:00 · 1200 m kum · Adana 7. koşu 17:30 · 1500 m sentetik · Adana 8. koşu 18:00 · 1900 m kum
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kafa kafaya: bugünkü atların önceki karşılaşmaları
 URL: https://tjkdetay.com/kafa-kafaya/
 Açıklama: TJK koşularında yarışacak atların 2026'daki önceki karşılaşmaları: hangi at kimi kaç kez geçti, son karşılaşma ne zamandı. 128 karşılaşma çifti.
 Bölümler: Adana 1. koşu 14:30 · Adana 2. koşu 15:00 · Adana 3. koşu 15:30 · Adana 4. koşu 16:00 · Adana 5. koşu 16:30 · Adana 6. koşu 17:00 · Adana 7. koşu 17:30 · Adana 8. koşu 18:00
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Kazanma farkları: at yarışları kaç boyla kazanılıyor? (TJK 2026)
@@ -2413,7 +2413,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/pedigri/
 Açıklama: Bugün koşan atların baba, anne ve anne babası dahil üç kuşak pedigrisi ve akrabalı yetiştirme (inbreeding) listesi.
 Bölümler: Pedigri notu nasıl hesaplanır? · Günün akrabalı yetiştirmeleri · Adana 1. koşu · 14:30 · Adana 2. koşu · 15:00 · Adana 3. koşu · 15:30 · Adana 4. koşu · 16:00 · Adana 5. koşu · 16:30 · Adana 6. koşu · 17:00
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Performans: günlük seçimlerimizin isabeti | TJK Detay
@@ -2427,7 +2427,7 @@ Son içerik değişikliği: 2026-12-06
 URL: https://tjkdetay.com/sabit-ihtimalli/
 Açıklama: Sabit ihtimalli ilk 3 ve ilk 4 için alan büyüklüğü kuralı, bugünün uygun koşuları ve bir yıllık favori istatistiği.
 Bölümler: Plase ikili açık koşular · Tüm koşularda açık oyunlar
-Son içerik değişikliği: 2027-01-01
+Son içerik değişikliği: 2027-01-02
 İlgili sayfalar: https://tjkdetay.com/ara/, https://tjkdetay.com/premium/, https://tjkdetay.com/bahis-girdi-cikti/, https://tjkdetay.com/canli/, https://tjkdetay.com/program/, https://tjkdetay.com/bulten/
 
 ### Şampiyon atlar 2026: en çok kazanan İngiliz ve Arap atları
